@@ -1,0 +1,211 @@
+{
+  "html_count": 542,
+  "gzip_level": 4,
+  "wall_seconds": 0.5837421670000005,
+  "process_cpu_seconds": 0.47143499999999994,
+  "html_original_bytes": 54051474,
+  "gzip_added_bytes": 9075696,
+  "gzip_allocated_bytes": 10207232,
+  "python_zlib": "1.2.12",
+  "build_provenance": {
+    "requested_rebuild": true,
+    "nginx_rebuilt": true,
+    "client_rebuilt": true,
+    "input_files_sha256": {
+      "run.sh": "6230e3b75c5ad3e47198b18640144c5f66f221933205956b68d938874709a5e6",
+      "plan.json": "d8fc2ac7055a1ded36665648a4fd6ba6484b161103a47ddf7274b0050378bfbd",
+      "conf/A.conf": "5d5ed4dbcb3a7a1b2416709459c13f97107aaf3fac5a1a1804ea5189b3b70371",
+      "conf/AB.conf": "f6bc18128759399e5ea7e9ac5e9a14109809d3d10ba9f61902ee24e8e0bcf080",
+      "conf/B.conf": "5fa3615eb3a8074ee01dec19cae8479f076449519f78e60e0a3eb844b2ef4a89",
+      "conf/baseline.conf": "a3026fd0a49c064e0db65c0ed6135cd8ac61b2a110049c70209c2f8a48c73e54",
+      "conf/home.html": "0b4ebe5d7c602fc93064eb10924d86b2e456f57770e50b6a45ce6964403bda31",
+      "conf/http.conf": "c7442e41900683b352f85c1502b9a0d33bcd2ada03f969a5d67de3575e109c24",
+      "conf/main.conf": "97df20fccd6bc9f4747aa3bd1444e13abad20dd7e9432b7e4523a4ca0f91f86d",
+      "conf/server.conf.in": "38ba2e43ad4fb9dd30e4b22a3343b7b79b546e607b0c8ada7e7849be443fa167",
+      "scripts/benchmark.c": "42a4c80fb6ea948c94449160c8befade0265c74d95f06b8d08aa010b436813e9",
+      "scripts/experiment.py": "804b920d4ed455fc38f682f940ded1997d958c512d940d1ed7edeee0507bb0aa",
+      "scripts/plot.py": "d57bcad55492b355a3035309084420d183a4504846aef4381e638fd991d48557",
+      "scripts/prepare.py": "f0ba2766e4ffa289001efadf13e2c86b42514e1913b94a874debc71b9e02e8c7",
+      "scripts/report.py": "0a5d13a92dd5aca264b09547a3b82cdc42af5192c930d0fdac2faea564fedb58",
+      "scripts/results.py": "72ebddf2f38f187ca3b30c61c2f224de825cb836a1576b4efbc3fc492b777e0d",
+      "scripts/source_bundle.py": "f9990a103f7099240cf5c77cdc0e0168f5ee9f326ce0876c689633ce68008aba"
+    },
+    "nginx": {
+      "input_digest": "2ceed7a946737a886f1feac2f2511bdc9a4baa90042260fdbf25813a10e9eaf4",
+      "inputs": {
+        "source_sha256": "2c96a946bfb0882a21744ed429770a2123ae1828c7c48665092993ddee91a918",
+        "version": "1.28.3",
+        "configure": [
+          "./configure",
+          "--with-http_gzip_static_module",
+          "--with-debug",
+          "--without-http_rewrite_module"
+        ],
+        "make": [
+          "/usr/bin/make",
+          "-j",
+          "4"
+        ],
+        "environment": {
+          "system": "Darwin",
+          "release": "25.3.0",
+          "machine": "arm64",
+          "clang": "Apple clang version 21.0.0 (clang-2100.1.1.101)\nTarget: arm64-apple-darwin25.3.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin",
+          "cc": "Apple clang version 21.0.0 (clang-2100.1.1.101)\nTarget: arm64-apple-darwin25.3.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin",
+          "sdk_path": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+          "sdk_version": "26.5",
+          "environment": {
+            "CC": null,
+            "CFLAGS": null,
+            "CPPFLAGS": null,
+            "LDFLAGS": null,
+            "SDKROOT": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+            "MACOSX_DEPLOYMENT_TARGET": null,
+            "PATH": "/Users/wuzhixuan/development/flutter/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/Users/wuzhixuan/.local/node/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/opt/pmk/env/global/bin:/Applications/ChatGPT.app/Contents/Resources/codex-cli/codex-path:/Users/wuzhixuan/.codex/tmp/arg0-macos/codex-arg0VwbajR:/Users/wuzhixuan/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override:/Users/wuzhixuan/development/flutter/bin:/Users/wuzhixuan/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback:/Applications/ChatGPT.app/Contents/Resources:/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS"
+          }
+        }
+      },
+      "commands": [
+        {
+          "argv": [
+            "./configure",
+            "--with-http_gzip_static_module",
+            "--with-debug",
+            "--without-http_rewrite_module"
+          ],
+          "cwd": "/Users/wuzhixuan/研一/系统优化/项目作业/reproduction/clean/项目作业/build/tmp_qhau2tq/nginx-1.28.3"
+        },
+        {
+          "argv": [
+            "/usr/bin/make",
+            "-j",
+            "4"
+          ],
+          "cwd": "/Users/wuzhixuan/研一/系统优化/项目作业/reproduction/clean/项目作业/build/tmp_qhau2tq/nginx-1.28.3"
+        }
+      ],
+      "build_log": "history/20261204-214936-nginx-ajh4ngu0/build.log",
+      "extract_command": [
+        "/usr/bin/tar",
+        "-xzf",
+        "/Users/wuzhixuan/研一/系统优化/项目作业/reproduction/clean/项目作业/data/nginx-1.28.3.tar.gz",
+        "-C",
+        "/Users/wuzhixuan/研一/系统优化/项目作业/reproduction/clean/项目作业/build/tmp_qhau2tq"
+      ],
+      "artifact_sha256": {
+        "nginx": "033abf666847a6599a4fb8846cf8eeaa463ec8bf3b764ec771603b4fe7764c2a",
+        "mime.types": "6f95d1d7d75e3c072907d845622a69d23110d1266c16ff122b3109b8b21f3ae9",
+        "features.txt": "b7b23caf2093a66fa23e2711d2747001d3632816b755bb9c8e9dd8d880fc0707"
+      },
+      "nginx_V": "nginx version: nginx/1.28.3\nbuilt by clang 21.0.0 (clang-2100.1.1.101)\nconfigure arguments: --with-http_gzip_static_module --with-debug --without-http_rewrite_module"
+    },
+    "client": {
+      "input_digest": "145c02f592a9f1881ccdaa9c7359e0390e26cfc1d9d10591394bda56baec303d",
+      "inputs": {
+        "source_sha256": "42a4c80fb6ea948c94449160c8befade0265c74d95f06b8d08aa010b436813e9",
+        "compiler": "/usr/bin/clang",
+        "flags": [
+          "-O2",
+          "-std=c11",
+          "-Wall",
+          "-Wextra",
+          "-Wno-deprecated-declarations"
+        ],
+        "link_flags": [
+          "-lcurl",
+          "-pthread"
+        ],
+        "environment": {
+          "system": "Darwin",
+          "release": "25.3.0",
+          "machine": "arm64",
+          "clang": "Apple clang version 21.0.0 (clang-2100.1.1.101)\nTarget: arm64-apple-darwin25.3.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin",
+          "cc": "Apple clang version 21.0.0 (clang-2100.1.1.101)\nTarget: arm64-apple-darwin25.3.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin",
+          "sdk_path": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+          "sdk_version": "26.5",
+          "environment": {
+            "CC": null,
+            "CFLAGS": null,
+            "CPPFLAGS": null,
+            "LDFLAGS": null,
+            "SDKROOT": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+            "MACOSX_DEPLOYMENT_TARGET": null,
+            "PATH": "/Users/wuzhixuan/development/flutter/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/Users/wuzhixuan/.local/node/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/opt/pmk/env/global/bin:/Applications/ChatGPT.app/Contents/Resources/codex-cli/codex-path:/Users/wuzhixuan/.codex/tmp/arg0-macos/codex-arg0VwbajR:/Users/wuzhixuan/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override:/Users/wuzhixuan/development/flutter/bin:/Users/wuzhixuan/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback:/Applications/ChatGPT.app/Contents/Resources:/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS"
+          }
+        }
+      },
+      "commands": [
+        {
+          "argv": [
+            "/usr/bin/clang",
+            "-O2",
+            "-std=c11",
+            "-Wall",
+            "-Wextra",
+            "-Wno-deprecated-declarations",
+            "/Users/wuzhixuan/研一/系统优化/项目作业/reproduction/clean/项目作业/scripts/benchmark.c",
+            "-o",
+            "/Users/wuzhixuan/研一/系统优化/项目作业/reproduction/clean/项目作业/build/tmpr1pzkvsx/benchmark",
+            "-lcurl",
+            "-pthread"
+          ],
+          "cwd": "/Users/wuzhixuan/研一/系统优化/项目作业/reproduction/clean/项目作业"
+        }
+      ],
+      "build_log": "history/20261204-214952-client-e37th9xx/build.log",
+      "artifact_sha256": {
+        "benchmark": "23e55f5871c71de7cbfef969033e2726e8d82ece8c71cac3f97b8ff54c05e2e1"
+      }
+    },
+    "executed_binaries": {
+      "nginx": {
+        "path": "/Users/wuzhixuan/研一/系统优化/项目作业/reproduction/clean/项目作业/build/nginx-1.28.3/nginx",
+        "sha256": "033abf666847a6599a4fb8846cf8eeaa463ec8bf3b764ec771603b4fe7764c2a"
+      },
+      "client": {
+        "path": "/Users/wuzhixuan/研一/系统优化/项目作业/reproduction/clean/项目作业/build/benchmark",
+        "sha256": "23e55f5871c71de7cbfef969033e2726e8d82ece8c71cac3f97b8ff54c05e2e1"
+      }
+    }
+  },
+  "python_docs": {
+    "version": "3.13.5",
+    "file": "python-3.13.5-docs-html.zip",
+    "url": "https://www.python.org/ftp/python/doc/3.13.5/python-3.13.5-docs-html.zip",
+    "sha256": "17730fdc552da6c36a6cdcc1c3bcc66478033f679a99921bd25d4ca5bdc4d4ec",
+    "bytes": 15243970
+  },
+  "nginx_source": {
+    "version": "1.28.3",
+    "file": "nginx-1.28.3.tar.gz",
+    "url": "https://nginx.org/download/nginx-1.28.3.tar.gz",
+    "sha256": "2c96a946bfb0882a21744ed429770a2123ae1828c7c48665092993ddee91a918",
+    "bytes": 1284562
+  },
+  "measured_pages": [
+    {
+      "uri": "/docs/index.html",
+      "name": "文档首页",
+      "weight": 4,
+      "local_bytes": 15241
+    },
+    {
+      "uri": "/docs/tutorial/controlflow.html",
+      "name": "流程控制教程",
+      "weight": 3,
+      "local_bytes": 139049
+    },
+    {
+      "uri": "/docs/library/pathlib.html",
+      "name": "pathlib 库参考",
+      "weight": 2,
+      "local_bytes": 246012
+    },
+    {
+      "uri": "/docs/library/stdtypes.html",
+      "name": "内置类型参考",
+      "weight": 1,
+      "local_bytes": 672391
+    }
+  ]
+}

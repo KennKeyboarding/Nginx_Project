@@ -1,0 +1,28 @@
+{
+  "run": "/Users/wuzhixuan/研一/系统优化/项目作业/runs/20261204-214936-formal-ytnyegx3",
+  "old_run": "/Users/wuzhixuan/研一/系统优化/项目作业/runs/20261119-015858-formal-1nchmx32",
+  "requests": {
+    "html": 7074400,
+    "zip": 159520
+  },
+  "window_s": [
+    14.325789,
+    20.266168
+  ],
+  "verification_checks": 44,
+  "html_baseline_A_throughput_ratio": 41.89979425374968,
+  "zip_baseline_B_throughput_change_pct": 133.8230749968431,
+  "zip_baseline_B_cpu_change_pct": -56.31783724114264,
+  "maximum_gzip_body_difference_bytes": 2,
+  "report_sha256": "a18c38ea125119c975a0abff30b76c9ece8c4f38c263908bbc6ef2cd5f1dfce7",
+  "sources_sha256": {
+    "metadata.json": "598c345d5d4370b66175e29c4aa11ca58b32ff498d5fb0d9f85a727bda5eeadc",
+    "preparation.json": "7405010448e3bcfad02a75a44572d7078a0a6f97406c75f31865c03ae0f8c4c8",
+    "summary.csv": "724d4d643807c807d009cc46ade773cfa159bb25ddbf4ea91c40446c3f4fada2",
+    "rounds.csv": "4cbcd791b10863b428205b7e026784984514aac31ff29b446601070243551c18",
+    "paired.csv": "90942af13afb3ddbba1d089c5476cf2898df9815e138825dec24b22d9df733ce",
+    "audit.json": "c8b6cb2db7163608fa2a7fc8af26b9f90f208697f3f98372335a0a2ee76f58cb",
+    "calibration.json": "4e855d18c5b03de5a8f7998098bfa10d8632114aaa69eee60769f7a9fd59052a",
+    "cpu_breakdown.png": "722dee59326c48cee6c2628018684e6abb9c42ccc892addd826698d363c5f56f"
+  }
+}

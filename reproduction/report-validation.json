@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "report_sha256": "a18c38ea125119c975a0abff30b76c9ece8c4f38c263908bbc6ef2cd5f1dfce7",
+  "numeric_table_cells_checked": 108,
+  "native_tables": 7,
+  "embedded_chart_matches_raw_result": true,
+  "report_facts_and_source_hashes_match": true
+}

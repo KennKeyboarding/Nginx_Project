@@ -1,0 +1,71 @@
+运行目录 /Users/wuzhixuan/研一/系统优化/项目作业/reproduction/clean/项目作业/runs/20261204-214936-formal-ytnyegx3
+在项目内从固定源码重新编译 Nginx 1.28.3。
+nginx version: nginx/1.28.3
+built by clang 21.0.0 (clang-2100.1.1.101)
+configure arguments: --with-http_gzip_static_module --with-debug --without-http_rewrite_module
+校验 HTML 原件并生成发布用 .gz。
+校准 baseline html：每线程 250 次。
+校准 baseline html：每线程 840 次。
+校准 baseline zip：每线程 48 次。
+校准 baseline zip：每线程 251 次。
+校准 A html：每线程 250 次。
+校准 A html：每线程 31610 次。
+校准 A zip：每线程 48 次。
+校准 A zip：每线程 247 次。
+校准 B html：每线程 250 次。
+校准 B html：每线程 840 次。
+校准 B zip：每线程 48 次。
+校准 B zip：每线程 596 次。
+校准 AB html：每线程 250 次。
+校准 AB html：每线程 29020 次。
+校准 AB zip：每线程 48 次。
+校准 AB zip：每线程 519 次。
+formal 第 1/4 轮，baseline（html、zip）。
+  html 15.25 秒，1343.2 req/s，最忙客户端线程 0.7% 。
+  zip 16.01 秒，5193.2 MiB/s，最忙客户端线程 18.8% 。
+formal 第 1/4 轮，A（html、zip）。
+  html 14.98 秒，59556.1 req/s，最忙客户端线程 22.1% 。
+  zip 15.40 秒，5337.3 MiB/s，最忙客户端线程 19.3% 。
+formal 第 1/4 轮，AB（html、zip）。
+  html 16.40 秒，50974.7 req/s，最忙客户端线程 22.3% 。
+  zip 19.26 秒，11307.9 MiB/s，最忙客户端线程 23.3% 。
+formal 第 1/4 轮，B（html、zip）。
+  html 15.25 秒，1322.0 req/s，最忙客户端线程 0.7% 。
+  zip 15.05 秒，13064.0 MiB/s，最忙客户端线程 24.8% 。
+formal 第 2/4 轮，A（zip、html）。
+  zip 15.36 秒，5351.1 MiB/s，最忙客户端线程 19.2% 。
+  html 15.30 秒，58322.2 req/s，最忙客户端线程 23.0% 。
+formal 第 2/4 轮，B（zip、html）。
+  zip 15.47 秒，12716.3 MiB/s，最忙客户端线程 24.5% 。
+  html 16.92 秒，1191.6 req/s，最忙客户端线程 0.8% 。
+formal 第 2/4 轮，baseline（zip、html）。
+  zip 16.63 秒，5000.1 MiB/s，最忙客户端线程 18.5% 。
+  html 15.48 秒，1323.0 req/s，最忙客户端线程 0.7% 。
+formal 第 2/4 轮，AB（zip、html）。
+  zip 17.43 秒，12493.2 MiB/s，最忙客户端线程 23.9% 。
+  html 15.09 秒，55380.4 req/s，最忙客户端线程 22.0% 。
+formal 第 3/4 轮，B（html、zip）。
+  html 15.34 秒，1314.4 req/s，最忙客户端线程 0.8% 。
+  zip 16.63 秒，11828.0 MiB/s，最忙客户端线程 25.0% 。
+formal 第 3/4 轮，AB（html、zip）。
+  html 16.23 秒，51505.4 req/s，最忙客户端线程 27.2% 。
+  zip 18.91 秒，11517.1 MiB/s，最忙客户端线程 24.7% 。
+formal 第 3/4 轮，A（html、zip）。
+  html 18.68 秒，47743.3 req/s，最忙客户端线程 26.2% 。
+  zip 16.11 秒，5101.0 MiB/s，最忙客户端线程 19.1% 。
+formal 第 3/4 轮，baseline（html、zip）。
+  html 15.56 秒，1316.6 req/s，最忙客户端线程 0.8% 。
+  zip 15.38 秒，5406.0 MiB/s，最忙客户端线程 19.2% 。
+formal 第 4/4 轮，AB（zip、html）。
+  zip 16.55 秒，13157.0 MiB/s，最忙客户端线程 24.3% 。
+  html 14.33 秒，58347.9 req/s，最忙客户端线程 22.6% 。
+formal 第 4/4 轮，baseline（zip、html）。
+  zip 15.68 秒，5303.8 MiB/s，最忙客户端线程 18.9% 。
+  html 15.39 秒，1330.8 req/s，最忙客户端线程 0.8% 。
+formal 第 4/4 轮，B（zip、html）。
+  zip 20.27 秒，9704.2 MiB/s，最忙客户端线程 26.3% 。
+  html 16.97 秒，1187.8 req/s，最忙客户端线程 0.8% 。
+formal 第 4/4 轮，A（zip、html）。
+  zip 16.01 秒，5131.0 MiB/s，最忙客户端线程 19.5% 。
+  html 16.87 秒，52869.6 req/s，最忙客户端线程 26.1% 。
+汇总文件 /Users/wuzhixuan/研一/系统优化/项目作业/reproduction/clean/项目作业/runs/20261204-214936-formal-ytnyegx3/summary.csv

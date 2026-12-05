@@ -1,0 +1,84 @@
+{
+  "nginx": {
+    "version": "1.28.3",
+    "file": "nginx-1.28.3.tar.gz",
+    "url": "https://nginx.org/download/nginx-1.28.3.tar.gz",
+    "sha256": "2c96a946bfb0882a21744ed429770a2123ae1828c7c48665092993ddee91a918"
+  },
+  "python_docs": {
+    "version": "3.13.5",
+    "file": "python-3.13.5-docs-html.zip",
+    "url": "https://www.python.org/ftp/python/doc/3.13.5/python-3.13.5-docs-html.zip",
+    "sha256": "17730fdc552da6c36a6cdcc1c3bcc66478033f679a99921bd25d4ca5bdc4d4ec"
+  },
+  "port": 18765,
+  "gzip_level": 4,
+  "concurrency": 4,
+  "workloads": {
+    "html": {
+      "warmup_per_thread": 200,
+      "pilot_per_thread": 250,
+      "formal_per_thread": 6000
+    },
+    "zip": {
+      "warmup_per_thread": 12,
+      "pilot_per_thread": 48,
+      "formal_per_thread": 192
+    }
+  },
+  "pages": [
+    {
+      "uri": "/docs/index.html",
+      "name": "文档首页",
+      "weight": 4
+    },
+    {
+      "uri": "/docs/tutorial/controlflow.html",
+      "name": "流程控制教程",
+      "weight": 3
+    },
+    {
+      "uri": "/docs/library/pathlib.html",
+      "name": "pathlib 库参考",
+      "weight": 2
+    },
+    {
+      "uri": "/docs/library/stdtypes.html",
+      "name": "内置类型参考",
+      "weight": 1
+    }
+  ],
+  "formal_order": [
+    [
+      "baseline",
+      "A",
+      "AB",
+      "B"
+    ],
+    [
+      "A",
+      "B",
+      "baseline",
+      "AB"
+    ],
+    [
+      "B",
+      "AB",
+      "A",
+      "baseline"
+    ],
+    [
+      "AB",
+      "baseline",
+      "B",
+      "A"
+    ]
+  ],
+  "measurement": {
+    "method": "calibrated_fixed_requests",
+    "target_seconds": 15,
+    "calibration_min_seconds": 2,
+    "calibration_target_seconds": 2.5,
+    "description": "Each condition is calibrated once; its fixed count is reused in all four rounds."
+  }
+}

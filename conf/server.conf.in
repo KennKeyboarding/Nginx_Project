@@ -1,0 +1,13 @@
+server {
+    listen 127.0.0.1:@PORT@;
+    server_name localhost;
+    root @SITE_ROOT@;
+    index index.html;
+
+    location = @ZIP_URI@ {
+        alias @ZIP_FILE@;
+        gzip off;
+        gzip_static off;
+        add_header Content-Disposition "attachment";
+    }
+}

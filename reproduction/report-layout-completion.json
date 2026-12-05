@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "performance_experiments_rerun": false,
+  "saved_run_files_unchanged": 983,
+  "report_sha256": "5c12f3590ffbe41a8d45beabd186723dcb88a743fdcedc3cc13b5f4696e9497e",
+  "report_pages": 11,
+  "figures": 5,
+  "tables": 8,
+  "visual_check": "All 11 rendered pages visually inspected; final native DOCX opened in Pages and title/performance figures/tables checked. No layout defect found.",
+  "tests": {
+    "passed": 33,
+    "log": "reproduction/report-layout-tests.log"
+  },
+  "report_checks": "reproduction/report-layout-validation.json",
+  "independent_data_audit": "reproduction/portable-audit.json",
+  "preserved_prior_report": "history/long-window-report-before-layout/系统优化项目报告.docx"
+}

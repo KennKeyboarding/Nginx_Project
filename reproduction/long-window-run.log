@@ -1,0 +1,28 @@
+运行目录 /Users/wuzhixuan/研一/系统优化/项目作业/reproduction/clean/项目作业/runs/20261204-214850-formal-1h777j68
+在项目内从固定源码重新编译 Nginx 1.28.3。
+nginx version: nginx/1.28.3
+built by clang 21.0.0 (clang-2100.1.1.101)
+configure arguments: --with-http_gzip_static_module --with-debug --without-http_rewrite_module
+校验 HTML 原件并生成发布用 .gz。
+本批次不满足实验条件，保留全部证据：/Users/wuzhixuan/研一/系统优化/项目作业/reproduction/clean/项目作业/runs/20261204-214850-formal-1h777j68
+原因：Command '['/Users/wuzhixuan/研一/系统优化/项目作业/reproduction/clean/项目作业/build/nginx-1.28.3/nginx', '-p', '/Users/wuzhixuan/研一/系统优化/项目作业/reproduction/clean/项目作业/runs/20261204-214850-formal-1h777j68/verify/baseline/', '-c', 'conf/baseline.conf', '-e', 'stderr', '-g', 'error_log logs/error.log debug;', '-T']' returned non-zero exit status 1.
+Traceback (most recent call last):
+  File "/Users/wuzhixuan/研一/系统优化/项目作业/reproduction/clean/项目作业/scripts/experiment.py", line 411, in <module>
+    main()
+  File "/Users/wuzhixuan/研一/系统优化/项目作业/reproduction/clean/项目作业/scripts/experiment.py", line 391, in main
+    run_experiment(run, plan, port, mode, nginx, client, zip_path)
+  File "/Users/wuzhixuan/研一/系统优化/项目作业/reproduction/clean/项目作业/scripts/experiment.py", line 311, in run_experiment
+    verification = {group: verify(run, nginx, group, port, plan, zip_path) for group in groups}
+  File "/Users/wuzhixuan/研一/系统优化/项目作业/reproduction/clean/项目作业/scripts/experiment.py", line 311, in <dictcomp>
+    verification = {group: verify(run, nginx, group, port, plan, zip_path) for group in groups}
+  File "/Users/wuzhixuan/研一/系统优化/项目作业/reproduction/clean/项目作业/scripts/experiment.py", line 145, in verify
+    with nginx_instance(work, nginx, group, port, plan, zip_path, trace=True):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/contextlib.py", line 117, in __enter__
+    return next(self.gen)
+  File "/Users/wuzhixuan/研一/系统优化/项目作业/reproduction/clean/项目作业/scripts/experiment.py", line 82, in nginx_instance
+    command = write_configs(work, nginx, group, port, plan, zip_path, trace)
+  File "/Users/wuzhixuan/研一/系统优化/项目作业/reproduction/clean/项目作业/scripts/experiment.py", line 63, in write_configs
+    subprocess.run(command + ["-T"], stdout=config_log, stderr=subprocess.STDOUT, check=True)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/subprocess.py", line 528, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/Users/wuzhixuan/研一/系统优化/项目作业/reproduction/clean/项目作业/build/nginx-1.28.3/nginx', '-p', '/Users/wuzhixuan/研一/系统优化/项目作业/reproduction/clean/项目作业/runs/20261204-214850-formal-1h777j68/verify/baseline/', '-c', 'conf/baseline.conf', '-e', 'stderr', '-g', 'error_log logs/error.log debug;', '-T']' returned non-zero exit status 1.

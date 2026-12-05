@@ -1,0 +1,492 @@
+{
+  "schema_version": 2,
+  "mode": "formal",
+  "port": 18765,
+  "started_at": "2026-12-04T21:49:53+08:00",
+  "plan": {
+    "nginx": {
+      "version": "1.28.3",
+      "file": "nginx-1.28.3.tar.gz",
+      "url": "https://nginx.org/download/nginx-1.28.3.tar.gz",
+      "sha256": "2c96a946bfb0882a21744ed429770a2123ae1828c7c48665092993ddee91a918"
+    },
+    "python_docs": {
+      "version": "3.13.5",
+      "file": "python-3.13.5-docs-html.zip",
+      "url": "https://www.python.org/ftp/python/doc/3.13.5/python-3.13.5-docs-html.zip",
+      "sha256": "17730fdc552da6c36a6cdcc1c3bcc66478033f679a99921bd25d4ca5bdc4d4ec"
+    },
+    "port": 18765,
+    "gzip_level": 4,
+    "concurrency": 4,
+    "workloads": {
+      "html": {
+        "warmup_per_thread": 200,
+        "pilot_per_thread": 250,
+        "formal_per_thread": 6000
+      },
+      "zip": {
+        "warmup_per_thread": 12,
+        "pilot_per_thread": 48,
+        "formal_per_thread": 192
+      }
+    },
+    "pages": [
+      {
+        "uri": "/docs/index.html",
+        "name": "文档首页",
+        "weight": 4
+      },
+      {
+        "uri": "/docs/tutorial/controlflow.html",
+        "name": "流程控制教程",
+        "weight": 3
+      },
+      {
+        "uri": "/docs/library/pathlib.html",
+        "name": "pathlib 库参考",
+        "weight": 2
+      },
+      {
+        "uri": "/docs/library/stdtypes.html",
+        "name": "内置类型参考",
+        "weight": 1
+      }
+    ],
+    "formal_order": [
+      [
+        "baseline",
+        "A",
+        "AB",
+        "B"
+      ],
+      [
+        "A",
+        "B",
+        "baseline",
+        "AB"
+      ],
+      [
+        "B",
+        "AB",
+        "A",
+        "baseline"
+      ],
+      [
+        "AB",
+        "baseline",
+        "B",
+        "A"
+      ]
+    ],
+    "measurement": {
+      "method": "calibrated_fixed_requests",
+      "target_seconds": 15,
+      "calibration_min_seconds": 2,
+      "calibration_target_seconds": 2.5,
+      "description": "Each condition is calibrated once; its fixed count is reused in all four rounds."
+    }
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "groups": [
+        "baseline",
+        "A",
+        "AB",
+        "B"
+      ],
+      "workloads": [
+        "html",
+        "zip"
+      ]
+    },
+    {
+      "round": 2,
+      "groups": [
+        "A",
+        "B",
+        "baseline",
+        "AB"
+      ],
+      "workloads": [
+        "zip",
+        "html"
+      ]
+    },
+    {
+      "round": 3,
+      "groups": [
+        "B",
+        "AB",
+        "A",
+        "baseline"
+      ],
+      "workloads": [
+        "html",
+        "zip"
+      ]
+    },
+    {
+      "round": 4,
+      "groups": [
+        "AB",
+        "baseline",
+        "B",
+        "A"
+      ],
+      "workloads": [
+        "zip",
+        "html"
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "round": 1,
+      "position": 1,
+      "group": "baseline",
+      "workload": "html",
+      "directory": "raw/01-01-baseline",
+      "started_at": "2026-12-04T21:50:25+08:00",
+      "requests_per_thread": 5120,
+      "status": "valid"
+    },
+    {
+      "round": 1,
+      "position": 1,
+      "group": "baseline",
+      "workload": "zip",
+      "directory": "raw/01-01-baseline",
+      "started_at": "2026-12-04T21:50:41+08:00",
+      "requests_per_thread": 1430,
+      "status": "valid"
+    },
+    {
+      "round": 1,
+      "position": 2,
+      "group": "A",
+      "workload": "html",
+      "directory": "raw/01-02-A",
+      "started_at": "2026-12-04T21:50:57+08:00",
+      "requests_per_thread": 223020,
+      "status": "valid"
+    },
+    {
+      "round": 1,
+      "position": 2,
+      "group": "A",
+      "workload": "zip",
+      "directory": "raw/01-02-A",
+      "started_at": "2026-12-04T21:51:16+08:00",
+      "requests_per_thread": 1413,
+      "status": "valid"
+    },
+    {
+      "round": 1,
+      "position": 3,
+      "group": "AB",
+      "workload": "html",
+      "directory": "raw/01-03-AB",
+      "started_at": "2026-12-04T21:51:32+08:00",
+      "requests_per_thread": 208970,
+      "status": "valid"
+    },
+    {
+      "round": 1,
+      "position": 3,
+      "group": "AB",
+      "workload": "zip",
+      "directory": "raw/01-03-AB",
+      "started_at": "2026-12-04T21:51:52+08:00",
+      "requests_per_thread": 3745,
+      "status": "valid"
+    },
+    {
+      "round": 1,
+      "position": 4,
+      "group": "B",
+      "workload": "html",
+      "directory": "raw/01-04-B",
+      "started_at": "2026-12-04T21:52:12+08:00",
+      "requests_per_thread": 5040,
+      "status": "valid"
+    },
+    {
+      "round": 1,
+      "position": 4,
+      "group": "B",
+      "workload": "zip",
+      "directory": "raw/01-04-B",
+      "started_at": "2026-12-04T21:52:28+08:00",
+      "requests_per_thread": 3382,
+      "status": "valid"
+    },
+    {
+      "round": 2,
+      "position": 1,
+      "group": "A",
+      "workload": "zip",
+      "directory": "raw/02-01-A",
+      "started_at": "2026-12-04T21:52:44+08:00",
+      "requests_per_thread": 1413,
+      "status": "valid"
+    },
+    {
+      "round": 2,
+      "position": 1,
+      "group": "A",
+      "workload": "html",
+      "directory": "raw/02-01-A",
+      "started_at": "2026-12-04T21:52:59+08:00",
+      "requests_per_thread": 223020,
+      "status": "valid"
+    },
+    {
+      "round": 2,
+      "position": 2,
+      "group": "B",
+      "workload": "zip",
+      "directory": "raw/02-02-B",
+      "started_at": "2026-12-04T21:53:19+08:00",
+      "requests_per_thread": 3382,
+      "status": "valid"
+    },
+    {
+      "round": 2,
+      "position": 2,
+      "group": "B",
+      "workload": "html",
+      "directory": "raw/02-02-B",
+      "started_at": "2026-12-04T21:53:34+08:00",
+      "requests_per_thread": 5040,
+      "status": "valid"
+    },
+    {
+      "round": 2,
+      "position": 3,
+      "group": "baseline",
+      "workload": "zip",
+      "directory": "raw/02-03-baseline",
+      "started_at": "2026-12-04T21:53:53+08:00",
+      "requests_per_thread": 1430,
+      "status": "valid"
+    },
+    {
+      "round": 2,
+      "position": 3,
+      "group": "baseline",
+      "workload": "html",
+      "directory": "raw/02-03-baseline",
+      "started_at": "2026-12-04T21:54:09+08:00",
+      "requests_per_thread": 5120,
+      "status": "valid"
+    },
+    {
+      "round": 2,
+      "position": 4,
+      "group": "AB",
+      "workload": "zip",
+      "directory": "raw/02-04-AB",
+      "started_at": "2026-12-04T21:54:26+08:00",
+      "requests_per_thread": 3745,
+      "status": "valid"
+    },
+    {
+      "round": 2,
+      "position": 4,
+      "group": "AB",
+      "workload": "html",
+      "directory": "raw/02-04-AB",
+      "started_at": "2026-12-04T21:54:44+08:00",
+      "requests_per_thread": 208970,
+      "status": "valid"
+    },
+    {
+      "round": 3,
+      "position": 1,
+      "group": "B",
+      "workload": "html",
+      "directory": "raw/03-01-B",
+      "started_at": "2026-12-04T21:55:03+08:00",
+      "requests_per_thread": 5040,
+      "status": "valid"
+    },
+    {
+      "round": 3,
+      "position": 1,
+      "group": "B",
+      "workload": "zip",
+      "directory": "raw/03-01-B",
+      "started_at": "2026-12-04T21:55:19+08:00",
+      "requests_per_thread": 3382,
+      "status": "valid"
+    },
+    {
+      "round": 3,
+      "position": 2,
+      "group": "AB",
+      "workload": "html",
+      "directory": "raw/03-02-AB",
+      "started_at": "2026-12-04T21:55:36+08:00",
+      "requests_per_thread": 208970,
+      "status": "valid"
+    },
+    {
+      "round": 3,
+      "position": 2,
+      "group": "AB",
+      "workload": "zip",
+      "directory": "raw/03-02-AB",
+      "started_at": "2026-12-04T21:55:56+08:00",
+      "requests_per_thread": 3745,
+      "status": "valid"
+    },
+    {
+      "round": 3,
+      "position": 3,
+      "group": "A",
+      "workload": "html",
+      "directory": "raw/03-03-A",
+      "started_at": "2026-12-04T21:56:16+08:00",
+      "requests_per_thread": 223020,
+      "status": "valid"
+    },
+    {
+      "round": 3,
+      "position": 3,
+      "group": "A",
+      "workload": "zip",
+      "directory": "raw/03-03-A",
+      "started_at": "2026-12-04T21:56:38+08:00",
+      "requests_per_thread": 1413,
+      "status": "valid"
+    },
+    {
+      "round": 3,
+      "position": 4,
+      "group": "baseline",
+      "workload": "html",
+      "directory": "raw/03-04-baseline",
+      "started_at": "2026-12-04T21:56:55+08:00",
+      "requests_per_thread": 5120,
+      "status": "valid"
+    },
+    {
+      "round": 3,
+      "position": 4,
+      "group": "baseline",
+      "workload": "zip",
+      "directory": "raw/03-04-baseline",
+      "started_at": "2026-12-04T21:57:11+08:00",
+      "requests_per_thread": 1430,
+      "status": "valid"
+    },
+    {
+      "round": 4,
+      "position": 1,
+      "group": "AB",
+      "workload": "zip",
+      "directory": "raw/04-01-AB",
+      "started_at": "2026-12-04T21:57:28+08:00",
+      "requests_per_thread": 3745,
+      "status": "valid"
+    },
+    {
+      "round": 4,
+      "position": 1,
+      "group": "AB",
+      "workload": "html",
+      "directory": "raw/04-01-AB",
+      "started_at": "2026-12-04T21:57:44+08:00",
+      "requests_per_thread": 208970,
+      "status": "valid"
+    },
+    {
+      "round": 4,
+      "position": 2,
+      "group": "baseline",
+      "workload": "zip",
+      "directory": "raw/04-02-baseline",
+      "started_at": "2026-12-04T21:58:02+08:00",
+      "requests_per_thread": 1430,
+      "status": "valid"
+    },
+    {
+      "round": 4,
+      "position": 2,
+      "group": "baseline",
+      "workload": "html",
+      "directory": "raw/04-02-baseline",
+      "started_at": "2026-12-04T21:58:18+08:00",
+      "requests_per_thread": 5120,
+      "status": "valid"
+    },
+    {
+      "round": 4,
+      "position": 3,
+      "group": "B",
+      "workload": "zip",
+      "directory": "raw/04-03-B",
+      "started_at": "2026-12-04T21:58:35+08:00",
+      "requests_per_thread": 3382,
+      "status": "valid"
+    },
+    {
+      "round": 4,
+      "position": 3,
+      "group": "B",
+      "workload": "html",
+      "directory": "raw/04-03-B",
+      "started_at": "2026-12-04T21:58:55+08:00",
+      "requests_per_thread": 5040,
+      "status": "valid"
+    },
+    {
+      "round": 4,
+      "position": 4,
+      "group": "A",
+      "workload": "zip",
+      "directory": "raw/04-04-A",
+      "started_at": "2026-12-04T21:59:14+08:00",
+      "requests_per_thread": 1413,
+      "status": "valid"
+    },
+    {
+      "round": 4,
+      "position": 4,
+      "group": "A",
+      "workload": "html",
+      "directory": "raw/04-04-A",
+      "started_at": "2026-12-04T21:59:30+08:00",
+      "requests_per_thread": 223020,
+      "status": "valid"
+    }
+  ],
+  "acceptance": {
+    "min_wall_s": 10.0,
+    "max_wall_s": 25.0,
+    "max_client_thread_pct": 85.0,
+    "max_new_connections": 0,
+    "max_errors": 0
+  },
+  "calibrated_requests_per_thread": {
+    "baseline": {
+      "html": 5120,
+      "zip": 1430
+    },
+    "A": {
+      "html": 223020,
+      "zip": 1413
+    },
+    "B": {
+      "html": 5040,
+      "zip": 3382
+    },
+    "AB": {
+      "html": 208970,
+      "zip": 3745
+    }
+  },
+  "finished_at": "2026-12-04T21:59:51+08:00"
+}

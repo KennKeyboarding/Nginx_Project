@@ -1,0 +1,89 @@
+workload,group,rounds,metric,unit,median,minimum,maximum
+html,baseline,4,throughput,req/s,1321.6535265206514,1312.6031008716886,1342.7719759460304
+html,baseline,4,median_ms,ms,2.4695,2.466,2.588
+html,baseline,4,p95_ms,ms,5.784000000000001,4.94,6.83
+html,baseline,4,cpu_cost,ms/1000 requests,750.9180633333333,740.467574625,753.6960173333334
+html,baseline,4,server_cpu_pct,% of one core,99.17914188847757,98.75054776663309,99.7406476940726
+html,baseline,4,client_cpu_pct,% of one core,3.0335118418917073,3.0196149578573226,3.068674628552465
+html,baseline,4,client_max_thread_pct,% of one core,0.7607665233099672,0.7581099743379714,0.7683076426416472
+html,baseline,4,wall_s,s,18.1594265,17.873474,18.284278
+html,baseline,4,new_connections,connections,0.0,0,0
+html,baseline,4,errors,requests,0.0,0,0
+html,baseline,4,total_errors,requests,0,,
+html,A,4,throughput,req/s,63831.03155523783,60292.418228407776,64579.1457793492
+html,A,4,median_ms,ms,0.059,0.059,0.062
+html,A,4,p95_ms,ms,0.0825,0.078,0.094
+html,A,4,cpu_cost,ms/1000 requests,15.475401895833333,15.360161416666667,16.196743
+html,A,4,server_cpu_pct,% of one core,98.77880320366341,97.65408028940361,99.19461033212517
+html,A,4,client_cpu_pct,% of one core,102.31321960958289,96.65533840817787,103.45861847733104
+html,A,4,client_max_thread_pct,% of one core,25.67774752288848,24.2981874298692,26.06491601861679
+html,A,4,wall_s,s,0.3760025,0.371637,0.39806
+html,A,4,new_connections,connections,0.0,0,0
+html,A,4,errors,requests,0.0,0,0
+html,A,4,total_errors,requests,0,,
+html,B,4,throughput,req/s,1321.0409083953018,1258.5483620019288,1323.984093213776
+html,B,4,median_ms,ms,2.45525,2.4044999999999996,2.474
+html,B,4,p95_ms,ms,4.9879999999999995,4.961,5.501
+html,B,4,cpu_cost,ms/1000 requests,753.1350433750001,751.2904496250001,764.9664965000001
+html,B,4,server_cpu_pct,% of one core,99.39588279872112,96.27473311564293,99.66261101722979
+html,B,4,client_cpu_pct,% of one core,3.044969941979631,3.0265338548800895,3.113159219640188
+html,B,4,client_max_thread_pct,% of one core,0.7653400004071,0.7573304075098832,0.7806416678618532
+html,B,4,wall_s,s,18.1674925,18.127106,19.069589
+html,B,4,new_connections,connections,0.0,0,0
+html,B,4,errors,requests,0.0,0,0
+html,B,4,total_errors,requests,0,,
+html,AB,4,throughput,req/s,61908.791926508646,60122.348980174655,62809.960612920535
+html,AB,4,median_ms,ms,0.0615,0.061,0.063
+html,AB,4,p95_ms,ms,0.0845,0.08,0.09
+html,AB,4,cpu_cost,ms/1000 requests,15.926591104166665,15.725428791666667,16.295996499999998
+html,AB,4,server_cpu_pct,% of one core,98.59174113568187,97.97535885527049,98.78490788390283
+html,AB,4,client_cpu_pct,% of one core,100.87308518025064,97.49164549858963,101.20725978461418
+html,AB,4,client_max_thread_pct,% of one core,25.35636156120941,24.482106254681554,25.50368128345045
+html,AB,4,wall_s,s,0.3876695,0.382105,0.399186
+html,AB,4,new_connections,connections,0.0,0,0
+html,AB,4,errors,requests,0.0,0,0
+html,AB,4,total_errors,requests,0,,
+zip,baseline,4,throughput,MiB/s,5650.034057804196,5483.633155495143,5865.0299711470125
+zip,baseline,4,median_ms,ms,10.08925,9.748999999999999,10.234
+zip,baseline,4,p95_ms,ms,11.782499999999999,11.042,14.522
+zip,baseline,4,cpu_cost,s/GiB,0.1775056972631768,0.17215153550605972,0.18240750126970934
+zip,baseline,4,server_cpu_pct,% of one core,97.94074397684658,97.68123259507817,98.60096829316595
+zip,baseline,4,client_cpu_pct,% of one core,81.19878815032078,80.44886283391236,82.60460513148627
+zip,baseline,4,client_max_thread_pct,% of one core,20.46761028270617,20.271102842294166,20.767793995734745
+zip,baseline,4,wall_s,s,1.9760975,1.903659,2.036062
+zip,baseline,4,new_connections,connections,0.0,0,0
+zip,baseline,4,errors,requests,0.0,0,0
+zip,baseline,4,total_errors,requests,0,,
+zip,A,4,throughput,MiB/s,5543.146835594355,5084.592224453891,5619.105780872699
+zip,A,4,median_ms,ms,10.31525,9.945,10.538499999999999
+zip,A,4,p95_ms,ms,12.8905,11.999,17.067
+zip,A,4,cpu_cost,s/GiB,0.18012541318090758,0.17669530508704387,0.1915609680463043
+zip,A,4,server_cpu_pct,% of one core,97.20285761125257,95.11810631221671,97.53143717787817
+zip,A,4,client_cpu_pct,% of one core,79.39414626183421,77.71685991730777,81.0706129018296
+zip,A,4,client_max_thread_pct,% of one core,20.029450355336778,19.60279815469251,20.43773962284018
+zip,A,4,wall_s,s,2.0145735,1.986974,2.195853
+zip,A,4,new_connections,connections,0.0,0,0
+zip,A,4,errors,requests,0.0,0,0
+zip,A,4,total_errors,requests,0,,
+zip,B,4,throughput,MiB/s,13883.997807326592,13766.500157631735,14268.811849861082
+zip,B,4,median_ms,ms,4.08375,3.99,4.154999999999999
+zip,B,4,p95_ms,ms,4.971500000000001,4.733,5.025
+zip,B,4,cpu_cost,s/GiB,0.0724743335338078,0.0707741392266027,0.07299645969564796
+zip,B,4,server_cpu_pct,% of one core,98.26500267834567,98.1353294830758,98.6194215293229
+zip,B,4,client_cpu_pct,% of one core,101.86767426613801,101.64242600447788,102.15960484718161
+zip,B,4,client_max_thread_pct,% of one core,25.770345954043,25.615499981337017,26.02134874970925
+zip,B,4,wall_s,s,0.804165,0.782477,0.811028
+zip,B,4,new_connections,connections,0.0,0,0
+zip,B,4,errors,requests,0.0,0,0
+zip,B,4,total_errors,requests,0,,
+zip,AB,4,throughput,MiB/s,13266.049314852899,11820.611865106275,14468.22966914747
+zip,AB,4,median_ms,ms,4.2364999999999995,3.933,4.6105
+zip,AB,4,p95_ms,ms,5.157500000000001,4.607,7.563
+zip,AB,4,cpu_cost,s/GiB,0.07520805129334121,0.06977719287905744,0.08268257679746366
+zip,AB,4,server_cpu_pct,% of one core,97.43162106054112,95.44518050094332,98.58910666431684
+zip,AB,4,client_cpu_pct,% of one core,100.93620269324761,98.25484439503288,103.165122872856
+zip,AB,4,client_max_thread_pct,% of one core,25.4796406746323,24.774034085923848,25.931356053007388
+zip,AB,4,wall_s,s,0.8416285,0.771692,0.944538
+zip,AB,4,new_connections,connections,0.0,0,0
+zip,AB,4,errors,requests,0.0,0,0
+zip,AB,4,total_errors,requests,0,,

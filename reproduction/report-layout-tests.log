@@ -1,0 +1,55 @@
+test_changed_numeric_cell_is_rejected (test_check_report.SemanticReportTests) ... ok
+test_duplicate_identity_is_rejected (test_check_report.SemanticReportTests) ... ok
+test_missing_identity_is_rejected_even_when_numbers_match (test_check_report.SemanticReportTests) ... ok
+test_reordered_and_additional_tables_are_accepted (test_check_report.SemanticReportTests) ... ok
+test_calibration_reuses_completed_cycles_and_fixes_counts (test_experiment.ExperimentTests) ... 校准 baseline html：每线程 250 次。
+校准 baseline html：每线程 1250 次。
+校准 baseline zip：每线程 48 次。
+校准 baseline zip：每线程 240 次。
+校准 A html：每线程 250 次。
+校准 A html：每线程 1250 次。
+校准 A zip：每线程 48 次。
+校准 A zip：每线程 240 次。
+校准 B html：每线程 250 次。
+校准 B html：每线程 1250 次。
+校准 B zip：每线程 48 次。
+校准 B zip：每线程 240 次。
+校准 AB html：每线程 250 次。
+校准 AB html：每线程 1250 次。
+校准 AB zip：每线程 48 次。
+校准 AB zip：每线程 240 次。
+ok
+test_failed_client_keeps_compressed_samples_and_outputs (test_experiment.ExperimentTests) ... ok
+test_failed_measurement_is_marked_invalid_and_server_context_closes (test_experiment.ExperimentTests) ... formal 第 1/4 轮，baseline（html、zip）。
+ok
+test_non_integral_html_cycle_never_starts_client (test_experiment.ExperimentTests) ... ok
+test_cli_hash_failure_is_nonzero_and_keeps_data_result (test_independent_audit.ArtifactAuditTests) ... ok
+test_default_does_not_open_historical_paths (test_independent_audit.ArtifactAuditTests) ... ok
+test_explicit_missing_file_is_clearly_unchecked (test_independent_audit.ArtifactAuditTests) ... ok
+test_hash_mismatch_is_failure (test_independent_audit.ArtifactAuditTests) ... ok
+test_one_provided_artifact_does_not_claim_both_verified (test_independent_audit.ArtifactAuditTests) ... ok
+test_relocated_artifact_compares_by_hash (test_independent_audit.ArtifactAuditTests) ... ok
+test_binary_without_manifest_is_rebuilt (test_prepare.BuildCacheTests) ... ok
+test_changed_binary_requires_rebuild (test_prepare.BuildCacheTests) ... ok
+test_changed_source_flags_or_platform_requires_rebuild (test_prepare.BuildCacheTests) ... ok
+test_missing_log_or_malformed_manifest_requires_rebuild (test_prepare.BuildCacheTests) ... ok
+test_valid_cached_build (test_prepare.BuildCacheTests) ... ok
+test_comparison_estimands_are_distinct (test_results.EvidenceAuditTests) ... ok
+test_duplicate_sequence (test_results.EvidenceAuditTests) ... ok
+test_formal_http_error_invalidates_previously_valid_output (test_results.EvidenceAuditTests) ... ok
+test_html_body_length_failure (test_results.EvidenceAuditTests) ... ok
+test_incomplete_batch (test_results.EvidenceAuditTests) ... ok
+test_independent_hash_mismatch (test_results.EvidenceAuditTests) ... ok
+test_missing_samples (test_results.EvidenceAuditTests) ... ok
+test_reconnection_failure (test_results.EvidenceAuditTests) ... ok
+test_valid_fixture_reconstructs_counts_and_percentiles (test_results.EvidenceAuditTests) ... ok
+test_warmup_error (test_results.EvidenceAuditTests) ... ok
+test_window_and_client_acceptance (test_results.EvidenceAuditTests) ... ok
+test_wrong_cpu_timebase_conversion (test_results.EvidenceAuditTests) ... ok
+test_wrong_visit_order (test_results.EvidenceAuditTests) ... ok
+test_zip_body_mismatch_failure (test_results.EvidenceAuditTests) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 0.077s
+
+OK

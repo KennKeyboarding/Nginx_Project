@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "report": "系统优化项目报告.md",
+  "report_sha256": "031749d459372d50417e444207394e1ece43b1c9139cd0f4757f56217f1d95f2",
+  "figure_count": 9,
+  "render_checked": true,
+  "visual_review": "All nine images and rendered report checked; no clipped labels, missing Chinese glyphs or broken images observed.",
+  "unit_tests_passed": 40,
+  "prose_claims_checked": 49,
+  "plot_values_recalculated": 220,
+  "histogram_samples_checked": 3650240,
+  "original_evidence": {
+    "status": "passed",
+    "checked_files": 983,
+    "changed_files": [],
+    "performance_experiments_rerun": false
+  },
+  "legacy_word": "history/word-report-before-markdown/系统优化项目报告.docx",
+  "updated_files_sha256": {
+    "README.md": "7ae2466d848e8b2254f54c49e9b4e1f239308b22b0d1c70a312a38d5a944a519",
+    "scripts/report_md.py": "bc9cb90e46e546ae335139dc2fb06497fe4d171e7e3e04cd2eac5351e85e6976",
+    "scripts/figures.py": "4a6a455ec227ea3f79476de2c2e495667f9583f4aea7f64281d8938edab2dc2a",
+    "scripts/check_report_md.py": "c961c1d1616b902f5ec2fe4f565507ba17c64fb45f7d64f96c577d5df03b0003",
+    "scripts/package_delivery.py": "facf7462c9694b28994779edeb88c8642c81b25adf86ed3d6664492b2be967ef",
+    "tests/test_check_report_md.py": "3d3da013e5e3baca1e50426c026a1eb2468a666494fb9fbdbdf8c437c8275692",
+    "figure/manifest.json": "402d9a804c0f79ab1a29bb13381cd9fdcbb817bb2f7d4e01eca4c4ec10cb484b",
+    "figure/report-facts.json": "b8b7a7e65b3c63cf1f1768bdbe7b47bc8ba80c3801606491fedb219238bc7bbb"
+  },
+  "final_delivery": {
+    "directory": "Nginx_Project",
+    "format": "GitHub repository contents",
+    "report_preserved_byte_for_byte": true,
+    "figure_files_unchanged": true,
+    "report_generator_matches_current_report": true,
+    "report_validation": "passed",
+    "unit_tests_passed": 40,
+    "performance_experiments_rerun": false,
+    "new_delivery_directory_created": false,
+    "archive_rebuilt": false
+  }
+}

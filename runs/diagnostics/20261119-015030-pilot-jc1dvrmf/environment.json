@@ -1,0 +1,23 @@
+{
+  "hardware": {
+    "hw.model": "Mac17,2",
+    "machdep.cpu.brand_string": "Apple M5",
+    "hw.memsize": "25769803776",
+    "hw.physicalcpu": "10",
+    "hw.logicalcpu": "10",
+    "hw.perflevel0.physicalcpu": "4",
+    "hw.perflevel1.physicalcpu": "6"
+  },
+  "os": "ProductName:\t\tmacOS\nProductVersion:\t\t26.3\nBuildVersion:\t\t25D125",
+  "arch": "arm64",
+  "power": "Now drawing from 'AC Power'",
+  "python": "3.9.6 (default, Apr 17 2026, 18:15:52) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+  "python_zlib": "1.2.12",
+  "clang": "Apple clang version 21.0.0 (clang-2100.1.1.101)\nTarget: arm64-apple-darwin25.3.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin",
+  "libcurl": "libcurl/8.7.1 SecureTransport (LibreSSL/3.3.6) zlib/1.2.12 nghttp2/1.68.0",
+  "nginx": "nginx version: nginx/1.28.3\nbuilt by clang 21.0.0 (clang-2100.1.1.101)\nconfigure arguments: --with-http_gzip_static_module --with-debug --without-http_rewrite_module",
+  "nginx_features": [
+    "#define NGX_HAVE_KQUEUE  1",
+    "#define NGX_HAVE_SENDFILE  1"
+  ]
+}

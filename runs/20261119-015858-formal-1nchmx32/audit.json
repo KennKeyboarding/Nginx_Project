@@ -1,0 +1,11 @@
+{
+  "formal_batch": "20261119-015858-formal-1nchmx32",
+  "measurement_windows": 32,
+  "successful_requests": {
+    "html": 384000,
+    "zip": 12288
+  },
+  "errors": 0,
+  "new_connections": 0,
+  "verification_passed": 44
+}

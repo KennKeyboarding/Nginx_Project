@@ -1,0 +1,102 @@
+{
+  "schema": 3,
+  "run": "20261204-214936-formal-ytnyegx3",
+  "report_sha256": "031749d459372d50417e444207394e1ece43b1c9139cd0f4757f56217f1d95f2",
+  "requests": {
+    "html": 7074400,
+    "zip": 159520
+  },
+  "window_s": [
+    14.325789,
+    20.266168
+  ],
+  "verification_checks": 44,
+  "main_results": {
+    "html_baseline_A_throughput_ratio": 41.89979425374968,
+    "zip_baseline_B_throughput_change_pct": 133.8230749968431,
+    "zip_baseline_B_cpu_change_pct": -56.31783724114264
+  },
+  "figures": [
+    {
+      "file": "processing_paths.png",
+      "link": "figure/processing_paths.png",
+      "sha256": "96ffc5d6312c05ce2ead00814498e5659df0880977e8d79a580935c02351172e",
+      "alt": "动态压缩、发布时预压缩与文件发送路径示意",
+      "caption": "图 1　两项优化作用的处理环节。发布时生成的压缩副本可被后续请求复用；路径切换的收益由实验检验。"
+    },
+    {
+      "file": "workload.png",
+      "link": "figure/workload.png",
+      "sha256": "2a1c5486eafc7cb95e2429a6b2fcf644d8e8471ec1196c6002427aba095329e0",
+      "alt": "四个文档页面的请求比例与原始大小",
+      "caption": "图 2　网页访问负载。圆环表示人工设定的请求次数占比，柱形表示原始页面大小；请求比例不等于传输字节占比。"
+    },
+    {
+      "file": "measurement_windows.png",
+      "link": "figure/measurement_windows.png",
+      "sha256": "405c6ebc0688ce090f1ccdf867c116ac518fb269853552e6f462499192e994ac",
+      "alt": "四轮八种条件的正式测量窗口",
+      "caption": "图 3　正式测量窗口。每个单元对应一轮中的一个负载与配置条件；全部窗口满足预先设定的 10–25 秒范围。"
+    },
+    {
+      "file": "html_performance.png",
+      "link": "figure/html_performance.png",
+      "sha256": "694628deef98d675e652d7dd7d1dd0ea9b50e3ab4fe5724404359aa4c0dcc8bb",
+      "alt": "四组网页吞吐与P95的柱形和逐轮观察点",
+      "caption": "图 4　网页性能。柱高概括四轮中位数，观察点与范围线呈现逐轮波动；吞吐越高越好，P95 越低越好。"
+    },
+    {
+      "file": "html_latency_histogram.png",
+      "link": "figure/html_latency_histogram.png",
+      "sha256": "a3583bbfef5a4f64867b2c8f9735e768b891e877feea246ffe98168685bf9c59",
+      "alt": "基线与预压缩网页请求的完整延迟分布直方图",
+      "caption": "图 5　HTML 请求完成时间的分布。每个柱的高度为该延迟箱内请求占比的四轮平均值；对数分箱覆盖完整范围，不能把这些请求当作独立实验轮次。"
+    },
+    {
+      "file": "zip_performance.png",
+      "link": "figure/zip_performance.png",
+      "sha256": "fec1599f8edc3a21c1f75aa5df1c06128544056307388d6bb9809535d3cb7d66",
+      "alt": "四组ZIP有效吞吐完整下载耗时和单位CPU",
+      "caption": "图 6　离线下载的三个指标。柱形、观察点与范围线分别呈现中位数、逐轮值和最小至最大范围；吞吐应结合完整下载耗时与单位数据 CPU 一起判断。"
+    },
+    {
+      "file": "cpu_breakdown.png",
+      "link": "figure/cpu_breakdown.png",
+      "sha256": "3fc321b92ef7a59bcd988e8ad0e052b96c21fc4774ec251210548bbeacb2dbca",
+      "alt": "网页与ZIP的用户态和系统态单位CPU分解",
+      "caption": "图 7　单位工作量 CPU 分解。分面呈现用户态与系统态成本，避免占比图掩盖总量变化；各面板独立刻度。"
+    },
+    {
+      "file": "rounds.png",
+      "link": "figure/rounds.png",
+      "sha256": "054b226f6ce761998390efc82ff61fe6159ff7fb54b3aac75776595905eee12f",
+      "alt": "四轮HTML和ZIP吞吐折线图",
+      "caption": "图 8　逐轮吞吐。三个面板分别展示动态网页、预压缩网页与 ZIP 下载，各自使用清楚标注的刻度；同一轮内配置仍按交错顺序依次测量。"
+    },
+    {
+      "file": "combination.png",
+      "link": "figure/combination.png",
+      "sha256": "4109dc0a52f74fd94e0be1c595faf6eddde660f0d4ef73c03f440dc4f1609107",
+      "alt": "A+B相对A和B的四轮吞吐变化发散柱形图",
+      "caption": "图 9　组合配置的同轮吞吐变化。零线以上表示 A+B 更高，以下表示更低；HTML 与 ZIP 分别以 A、B 为参照。"
+    }
+  ],
+  "figures_manifest_sha256": "402d9a804c0f79ab1a29bb13381cd9fdcbb817bb2f7d4e01eca4c4ec10cb484b",
+  "sources_sha256": {
+    "metadata.json": "598c345d5d4370b66175e29c4aa11ca58b32ff498d5fb0d9f85a727bda5eeadc",
+    "environment.json": "d50a043fdb8c2a62e4b5cc75226cd98a248305bd637b092ca955c3f5eab35f54",
+    "preparation.json": "7405010448e3bcfad02a75a44572d7078a0a6f97406c75f31865c03ae0f8c4c8",
+    "summary.csv": "724d4d643807c807d009cc46ade773cfa159bb25ddbf4ea91c40446c3f4fada2",
+    "rounds.csv": "4cbcd791b10863b428205b7e026784984514aac31ff29b446601070243551c18",
+    "paired.csv": "90942af13afb3ddbba1d089c5476cf2898df9815e138825dec24b22d9df733ce",
+    "audit.json": "c8b6cb2db7163608fa2a7fc8af26b9f90f208697f3f98372335a0a2ee76f58cb",
+    "calibration.json": "4e855d18c5b03de5a8f7998098bfa10d8632114aaa69eee60769f7a9fd59052a",
+    "verification.json": "4441db688de0410c42141c612b315cab936eac3918abfe2d1f508e8391cdc4be"
+  },
+  "context_sources_sha256": {
+    "runs/20261119-015858-formal-1nchmx32/summary.csv": "72886dc3359de004673f4e444f2483e17a3fcd7dbe1f93da6ac19aaf62e0da9f",
+    "runs/20261119-015658-pilot-3w3x0aa_/rounds.csv": "880a3dc9cabd637daa66bd59a85f0f7e31470e79af77c9e2656223df38c04621",
+    "runs/diagnostics/20261119-015030-pilot-jc1dvrmf/rounds.csv": "496db6e9c9f0f16de53cdb012a957eda52a74d0ee0f477883e6499d183b2fdbb"
+  },
+  "generator_sha256": "bc9cb90e46e546ae335139dc2fb06497fe4d171e7e3e04cd2eac5351e85e6976"
+}

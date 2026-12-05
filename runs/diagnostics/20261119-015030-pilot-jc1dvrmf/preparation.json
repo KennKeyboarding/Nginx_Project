@@ -1,0 +1,50 @@
+{
+  "html_count": 542,
+  "gzip_level": 4,
+  "wall_seconds": 0.525791333,
+  "process_cpu_seconds": 0.411844,
+  "html_original_bytes": 54051474,
+  "gzip_added_bytes": 9075696,
+  "gzip_allocated_bytes": 10207232,
+  "python_zlib": "1.2.12",
+  "python_docs": {
+    "version": "3.13.5",
+    "file": "python-3.13.5-docs-html.zip",
+    "url": "https://www.python.org/ftp/python/doc/3.13.5/python-3.13.5-docs-html.zip",
+    "sha256": "17730fdc552da6c36a6cdcc1c3bcc66478033f679a99921bd25d4ca5bdc4d4ec",
+    "bytes": 15243970
+  },
+  "nginx_source": {
+    "version": "1.28.3",
+    "file": "nginx-1.28.3.tar.gz",
+    "url": "https://nginx.org/download/nginx-1.28.3.tar.gz",
+    "sha256": "2c96a946bfb0882a21744ed429770a2123ae1828c7c48665092993ddee91a918",
+    "bytes": 1284562
+  },
+  "measured_pages": [
+    {
+      "uri": "/docs/index.html",
+      "name": "文档首页",
+      "weight": 4,
+      "local_bytes": 15241
+    },
+    {
+      "uri": "/docs/tutorial/controlflow.html",
+      "name": "流程控制教程",
+      "weight": 3,
+      "local_bytes": 139049
+    },
+    {
+      "uri": "/docs/library/pathlib.html",
+      "name": "pathlib 库参考",
+      "weight": 2,
+      "local_bytes": 246012
+    },
+    {
+      "uri": "/docs/library/stdtypes.html",
+      "name": "内置类型参考",
+      "weight": 1,
+      "local_bytes": 672391
+    }
+  ]
+}

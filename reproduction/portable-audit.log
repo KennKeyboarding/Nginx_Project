@@ -1,0 +1,78 @@
+checked 1 baseline html: 20480
+checked 1 baseline zip: 5720
+checked 1 A html: 892080
+checked 1 A zip: 5652
+checked 1 AB html: 835880
+checked 1 AB zip: 14980
+checked 1 B html: 20160
+checked 1 B zip: 13528
+checked 2 A zip: 5652
+checked 2 A html: 892080
+checked 2 B zip: 13528
+checked 2 B html: 20160
+checked 2 baseline zip: 5720
+checked 2 baseline html: 20480
+checked 2 AB zip: 14980
+checked 2 AB html: 835880
+checked 3 B html: 20160
+checked 3 B zip: 13528
+checked 3 AB html: 835880
+checked 3 AB zip: 14980
+checked 3 A html: 892080
+checked 3 A zip: 5652
+checked 3 baseline html: 20480
+checked 3 baseline zip: 5720
+checked 4 AB zip: 14980
+checked 4 AB html: 835880
+checked 4 baseline zip: 5720
+checked 4 baseline html: 20480
+checked 4 B zip: 13528
+checked 4 B html: 20160
+checked 4 A zip: 5652
+checked 4 A html: 892080
+{
+  "status": "passed",
+  "scope": "Independent formulas and raw sample parsing, no project statistics imports",
+  "run": "/Users/wuzhixuan/研一/系统优化/项目作业/runs/20261204-214936-formal-ytnyegx3",
+  "saved_data_status": "passed",
+  "totals": {
+    "html": {
+      "requests": 7074400,
+      "errors": 0,
+      "new_connections": 0
+    },
+    "zip": {
+      "requests": 159520,
+      "errors": 0,
+      "new_connections": 0
+    }
+  },
+  "correctness_checks": 44,
+  "source_snapshots_verified": 17,
+  "metrics_checked": {
+    "round_rows": 32,
+    "summary_rows": 104,
+    "paired_rows": 48
+  },
+  "binary_checks": {
+    "status": "not_checked",
+    "files": {
+      "nginx": {
+        "expected_sha256": "033abf666847a6599a4fb8846cf8eeaa463ec8bf3b764ec771603b4fe7764c2a",
+        "recorded_path": "/Users/wuzhixuan/研一/系统优化/项目作业/reproduction/clean/项目作业/build/nginx-1.28.3/nginx",
+        "supplied_path": null,
+        "status": "not_checked",
+        "reason": "no_path_supplied"
+      },
+      "client": {
+        "expected_sha256": "23e55f5871c71de7cbfef969033e2726e8d82ece8c71cac3f97b8ff54c05e2e1",
+        "recorded_path": "/Users/wuzhixuan/研一/系统优化/项目作业/reproduction/clean/项目作业/build/benchmark",
+        "supplied_path": null,
+        "status": "not_checked",
+        "reason": "no_path_supplied"
+      }
+    },
+    "scope": "Explicit files only; recorded absolute paths are not accessed; no binary is executed."
+  },
+  "status_scope": "Saved-data audit, plus hash checks of any explicitly supplied artifacts. not_checked means artifact identity was not verified, not a data-audit failure."
+}

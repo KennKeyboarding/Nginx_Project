@@ -1,0 +1,130 @@
+{
+  "mode": "pilot",
+  "port": 18765,
+  "started_at": "2026-11-19T01:56:59+08:00",
+  "plan": {
+    "nginx": {
+      "version": "1.28.3",
+      "file": "nginx-1.28.3.tar.gz",
+      "url": "https://nginx.org/download/nginx-1.28.3.tar.gz",
+      "sha256": "2c96a946bfb0882a21744ed429770a2123ae1828c7c48665092993ddee91a918"
+    },
+    "python_docs": {
+      "version": "3.13.5",
+      "file": "python-3.13.5-docs-html.zip",
+      "url": "https://www.python.org/ftp/python/doc/3.13.5/python-3.13.5-docs-html.zip",
+      "sha256": "17730fdc552da6c36a6cdcc1c3bcc66478033f679a99921bd25d4ca5bdc4d4ec"
+    },
+    "port": 18765,
+    "gzip_level": 4,
+    "concurrency": 4,
+    "workloads": {
+      "html": {
+        "warmup_per_thread": 200,
+        "pilot_per_thread": 250,
+        "formal_per_thread": 6000
+      },
+      "zip": {
+        "warmup_per_thread": 12,
+        "pilot_per_thread": 48,
+        "formal_per_thread": 192
+      }
+    },
+    "pages": [
+      {
+        "uri": "/docs/index.html",
+        "name": "文档首页",
+        "weight": 4
+      },
+      {
+        "uri": "/docs/tutorial/controlflow.html",
+        "name": "流程控制教程",
+        "weight": 3
+      },
+      {
+        "uri": "/docs/library/pathlib.html",
+        "name": "pathlib 库参考",
+        "weight": 2
+      },
+      {
+        "uri": "/docs/library/stdtypes.html",
+        "name": "内置类型参考",
+        "weight": 1
+      }
+    ],
+    "formal_order": [
+      [
+        "baseline",
+        "A",
+        "AB",
+        "B"
+      ],
+      [
+        "A",
+        "B",
+        "baseline",
+        "AB"
+      ],
+      [
+        "B",
+        "AB",
+        "A",
+        "baseline"
+      ],
+      [
+        "AB",
+        "baseline",
+        "B",
+        "A"
+      ]
+    ]
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "groups": [
+        "baseline",
+        "AB"
+      ],
+      "workloads": [
+        "html",
+        "zip"
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "round": 1,
+      "position": 1,
+      "group": "baseline",
+      "workload": "html",
+      "directory": "raw/01-01-baseline",
+      "started_at": "2026-11-19T01:56:59+08:00"
+    },
+    {
+      "round": 1,
+      "position": 1,
+      "group": "baseline",
+      "workload": "zip",
+      "directory": "raw/01-01-baseline",
+      "started_at": "2026-11-19T01:57:01+08:00"
+    },
+    {
+      "round": 1,
+      "position": 2,
+      "group": "AB",
+      "workload": "html",
+      "directory": "raw/01-02-AB",
+      "started_at": "2026-11-19T01:57:02+08:00"
+    },
+    {
+      "round": 1,
+      "position": 2,
+      "group": "AB",
+      "workload": "zip",
+      "directory": "raw/01-02-AB",
+      "started_at": "2026-11-19T01:57:02+08:00"
+    }
+  ],
+  "finished_at": "2026-11-19T01:57:03+08:00"
+}

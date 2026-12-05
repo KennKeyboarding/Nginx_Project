@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "actual_command": "./run.sh all --rebuild",
+  "working_directory": "/Users/wuzhixuan/研一/系统优化/项目作业/reproduction/clean/项目作业",
+  "source_archive": {
+    "archive": "/Users/wuzhixuan/研一/系统优化/项目作业/reproduction/source-inputs.zip",
+    "sha256": "fc068956fcbe856e26d3cfa4644c36565c88920e3e9bbd21b01bf2340b3d379e",
+    "files": 21
+  },
+  "archived_run": "runs/20261204-214936-formal-ytnyegx3",
+  "source_run": "reproduction/clean/项目作业/runs/20261204-214936-formal-ytnyegx3",
+  "byte_identical_archived_files": 621,
+  "performance_inputs_matching_main_directory": [
+    "run.sh",
+    "plan.json",
+    "conf/http.conf",
+    "conf/home.html",
+    "conf/main.conf",
+    "conf/AB.conf",
+    "conf/server.conf.in",
+    "conf/A.conf",
+    "conf/B.conf",
+    "conf/baseline.conf",
+    "scripts/experiment.py",
+    "scripts/prepare.py",
+    "scripts/results.py",
+    "scripts/plot.py",
+    "scripts/benchmark.c"
+  ],
+  "independent_audit": "reproduction/independent-audit.json",
+  "old_formal_batch_files_unchanged": 361,
+  "note": "Report authoring source may be revised after measurement; performance source/configuration/plan are unchanged."
+}

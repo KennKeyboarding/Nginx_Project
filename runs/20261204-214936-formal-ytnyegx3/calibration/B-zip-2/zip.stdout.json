@@ -1,0 +1,15 @@
+{
+  "wall_ns": 2644138000,
+  "server_user_mach_ticks": 404831,
+  "server_sys_mach_ticks": 61090827,
+  "server_user_ns": 16867958,
+  "server_sys_ns": 2545451125,
+  "client_user_s": 0.872436,
+  "client_sys_s": 1.690383,
+  "threads": [
+    {"thread": 1, "warmup_errors": 0, "cpu_ns": 648414166, "wall_ns": 2642287000},
+    {"thread": 2, "warmup_errors": 0, "cpu_ns": 641131458, "wall_ns": 2643502000},
+    {"thread": 3, "warmup_errors": 0, "cpu_ns": 634204250, "wall_ns": 2644127000},
+    {"thread": 4, "warmup_errors": 0, "cpu_ns": 638979750, "wall_ns": 2643811000}
+  ]
+}

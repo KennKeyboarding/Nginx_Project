@@ -1,0 +1,11 @@
+[
+  "/Users/wuzhixuan/研一/系统优化/项目作业/build/nginx-1.28.3/nginx",
+  "-p",
+  "/Users/wuzhixuan/研一/系统优化/项目作业/runs/20261119-015858-formal-1nchmx32/raw/02-01-A/",
+  "-c",
+  "conf/A.conf",
+  "-e",
+  "stderr",
+  "-g",
+  "error_log logs/error.log warn;"
+]

@@ -1,0 +1,45 @@
+workload,group,rounds,metric,unit,median,minimum,maximum
+html,baseline,1,throughput,req/s,1350.8365730897144,1350.8365730897144,1350.8365730897144
+html,baseline,1,median_ms,ms,2.3419999999999996,2.3419999999999996,2.3419999999999996
+html,baseline,1,p95_ms,ms,4.921,4.921,4.921
+html,baseline,1,cpu_cost,ms/1000 requests,17.719658000000003,17.719658000000003,17.719658000000003
+html,baseline,1,server_cpu_pct,% of one core,2.3936362089041747,2.3936362089041747,2.3936362089041747
+html,baseline,1,client_cpu_pct,% of one core,3.085580900251526,3.085580900251526,3.085580900251526
+html,baseline,1,client_max_thread_pct,% of one core,0.7794969381797444,0.7794969381797444,0.7794969381797444
+html,baseline,1,wall_s,s,0.740282,0.740282,0.740282
+html,baseline,1,new_connections,connections,0,0,0
+html,baseline,1,errors,requests,0,0,0
+html,baseline,1,total_errors,requests,0,,
+html,AB,1,throughput,req/s,51628.8915276989,51628.8915276989,51628.8915276989
+html,AB,1,median_ms,ms,0.073,0.073,0.073
+html,AB,1,p95_ms,ms,0.1,0.1,0.1
+html,AB,1,cpu_cost,ms/1000 requests,0.458235,0.458235,0.458235
+html,AB,1,server_cpu_pct,% of one core,2.365816510919511,2.365816510919511,2.365816510919511
+html,AB,1,client_cpu_pct,% of one core,94.96618307604936,94.96618307604936,94.96618307604936
+html,AB,1,client_max_thread_pct,% of one core,24.00900491082967,24.00900491082967,24.00900491082967
+html,AB,1,wall_s,s,0.019369,0.019369,0.019369
+html,AB,1,new_connections,connections,0,0,0
+html,AB,1,errors,requests,0,0,0
+html,AB,1,total_errors,requests,0,,
+zip,baseline,1,throughput,MiB/s,6232.801674867501,6232.801674867501,6232.801674867501
+zip,baseline,1,median_ms,ms,9.1235,9.1235,9.1235
+zip,baseline,1,p95_ms,ms,11.744,11.744,11.744
+zip,baseline,1,cpu_cost,s/GiB,0.003745576605882763,0.003745576605882763,0.003745576605882763
+zip,baseline,1,server_cpu_pct,% of one core,2.2798277482900993,2.2798277482900993,2.2798277482900993
+zip,baseline,1,client_cpu_pct,% of one core,254.21775527931172,254.21775527931172,254.21775527931172
+zip,baseline,1,client_max_thread_pct,% of one core,64.5776651915292,64.5776651915292,64.5776651915292
+zip,baseline,1,wall_s,s,0.447833,0.447833,0.447833
+zip,baseline,1,new_connections,connections,0,0,0
+zip,baseline,1,errors,requests,0,0,0
+zip,baseline,1,total_errors,requests,0,,
+zip,AB,1,throughput,MiB/s,8802.02536133875,8802.02536133875,8802.02536133875
+zip,AB,1,median_ms,ms,6.4765,6.4765,6.4765
+zip,AB,1,p95_ms,ms,7.48,7.48,7.48
+zip,AB,1,cpu_cost,s/GiB,0.002139325602441534,0.002139325602441534,0.002139325602441534
+zip,AB,1,server_cpu_pct,% of one core,1.8389060750831716,1.8389060750831716,1.8389060750831716
+zip,AB,1,client_cpu_pct,% of one core,364.5071977043029,364.5071977043029,364.5071977043029
+zip,AB,1,client_max_thread_pct,% of one core,92.17595527090054,92.17595527090054,92.17595527090054
+zip,AB,1,wall_s,s,0.317115,0.317115,0.317115
+zip,AB,1,new_connections,connections,0,0,0
+zip,AB,1,errors,requests,0,0,0
+zip,AB,1,total_errors,requests,0,,

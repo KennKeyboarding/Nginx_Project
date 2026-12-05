@@ -1,0 +1,63 @@
+{
+  "schema": 2,
+  "run": "/Users/wuzhixuan/研一/系统优化/项目作业/runs/20261204-214936-formal-ytnyegx3",
+  "old_run": "/Users/wuzhixuan/研一/系统优化/项目作业/runs/20261119-015858-formal-1nchmx32",
+  "requests": {
+    "html": 7074400,
+    "zip": 159520
+  },
+  "window_s": [
+    14.325789,
+    20.266168
+  ],
+  "verification_checks": 44,
+  "html_baseline_A_throughput_ratio": 41.89979425374968,
+  "zip_baseline_B_throughput_change_pct": 133.8230749968431,
+  "zip_baseline_B_cpu_change_pct": -56.31783724114264,
+  "maximum_gzip_body_difference_bytes": 2,
+  "report_sha256": "5c12f3590ffbe41a8d45beabd186723dcb88a743fdcedc3cc13b5f4696e9497e",
+  "figures": [
+    {
+      "file": "processing_paths.png",
+      "caption": "图 1  两项优化的处理环节。发布时生成的 .gz 可复用；发送路径是否产生收益由测量判断。",
+      "sha256": "96ffc5d6312c05ce2ead00814498e5659df0880977e8d79a580935c02351172e"
+    },
+    {
+      "file": "html_performance.png",
+      "caption": "图 2  网页查阅性能。圆点为各轮，菱形为中位数，线段为观察范围；吞吐越高越好，P95 越低越好。",
+      "sha256": "6f74f90fb0a203ecc2d6514f7a853cfd588c6badd1ee023cc5b8c1117c9fff4a"
+    },
+    {
+      "file": "zip_performance.png",
+      "caption": "图 3  离线 ZIP 下载性能。圆点为各轮，菱形为中位数，线段为观察范围；有效吞吐与单位数据 CPU 共同衡量效率。",
+      "sha256": "1692c7750bf3e52b448a25b9100f831d17cb4c58617eb6c377529a5588ec18df"
+    },
+    {
+      "file": "cpu_breakdown.png",
+      "caption": "图 4  单位工作量的用户态与系统态 CPU。各分量独立统计，未将分量中位数相加作为总量。",
+      "sha256": "3fc321b92ef7a59bcd988e8ad0e052b96c21fc4774ec251210548bbeacb2dbca"
+    },
+    {
+      "file": "combination.png",
+      "caption": "图 5  组合配置相对单项配置的逐轮吞吐变化。正值表示 A+B 更高，虚线为零；每个点代表一个重复轮次。",
+      "sha256": "ad652f07f67108569effdd63f898110b0788673e823596677f600d9b078014f0"
+    }
+  ],
+  "figure_manifest_sha256": "a23b88b951e531477ae0d2e1ec66f677bd421766e48db0eebb5b3c86b13d17d2",
+  "context_sources_sha256": {
+    "runs/20261119-015858-formal-1nchmx32/summary.csv": "72886dc3359de004673f4e444f2483e17a3fcd7dbe1f93da6ac19aaf62e0da9f",
+    "runs/20261119-015658-pilot-3w3x0aa_/rounds.csv": "880a3dc9cabd637daa66bd59a85f0f7e31470e79af77c9e2656223df38c04621",
+    "runs/diagnostics/20261119-015030-pilot-jc1dvrmf/rounds.csv": "496db6e9c9f0f16de53cdb012a957eda52a74d0ee0f477883e6499d183b2fdbb"
+  },
+  "sources_sha256": {
+    "metadata.json": "598c345d5d4370b66175e29c4aa11ca58b32ff498d5fb0d9f85a727bda5eeadc",
+    "environment.json": "d50a043fdb8c2a62e4b5cc75226cd98a248305bd637b092ca955c3f5eab35f54",
+    "preparation.json": "7405010448e3bcfad02a75a44572d7078a0a6f97406c75f31865c03ae0f8c4c8",
+    "summary.csv": "724d4d643807c807d009cc46ade773cfa159bb25ddbf4ea91c40446c3f4fada2",
+    "rounds.csv": "4cbcd791b10863b428205b7e026784984514aac31ff29b446601070243551c18",
+    "paired.csv": "90942af13afb3ddbba1d089c5476cf2898df9815e138825dec24b22d9df733ce",
+    "audit.json": "c8b6cb2db7163608fa2a7fc8af26b9f90f208697f3f98372335a0a2ee76f58cb",
+    "calibration.json": "4e855d18c5b03de5a8f7998098bfa10d8632114aaa69eee60769f7a9fd59052a",
+    "verification.json": "4441db688de0410c42141c612b315cab936eac3918abfe2d1f508e8391cdc4be"
+  }
+}
